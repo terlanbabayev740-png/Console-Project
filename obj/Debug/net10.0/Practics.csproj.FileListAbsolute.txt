@@ -1,0 +1,14 @@
+C:\Users\terla\source\repos\Practics\Practics\bin\Debug\net10.0\Practics.exe
+C:\Users\terla\source\repos\Practics\Practics\bin\Debug\net10.0\Practics.deps.json
+C:\Users\terla\source\repos\Practics\Practics\bin\Debug\net10.0\Practics.runtimeconfig.json
+C:\Users\terla\source\repos\Practics\Practics\bin\Debug\net10.0\Practics.dll
+C:\Users\terla\source\repos\Practics\Practics\bin\Debug\net10.0\Practics.pdb
+C:\Users\terla\source\repos\Practics\Practics\obj\Debug\net10.0\Practics.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\terla\source\repos\Practics\Practics\obj\Debug\net10.0\Practics.AssemblyInfoInputs.cache
+C:\Users\terla\source\repos\Practics\Practics\obj\Debug\net10.0\Practics.AssemblyInfo.cs
+C:\Users\terla\source\repos\Practics\Practics\obj\Debug\net10.0\Practics.csproj.CoreCompileInputs.cache
+C:\Users\terla\source\repos\Practics\Practics\obj\Debug\net10.0\Practics.dll
+C:\Users\terla\source\repos\Practics\Practics\obj\Debug\net10.0\refint\Practics.dll
+C:\Users\terla\source\repos\Practics\Practics\obj\Debug\net10.0\Practics.pdb
+C:\Users\terla\source\repos\Practics\Practics\obj\Debug\net10.0\Practics.genruntimeconfig.cache
+C:\Users\terla\source\repos\Practics\Practics\obj\Debug\net10.0\ref\Practics.dll
